@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plataforma Ciudadana Inteligente</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Encabezado principal con logo, menú de navegación y botón hamburguesa -->
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <div class="logo-wrap">
+        <div class="logo-box">PCI</div>
+        <div>
+          <strong>Bruselas, experiencia que debes vivir</strong>
+          <small>Portal de Servicios y Atención Ciudadana</small>
+        </div>
+      </div>
+
+      <!-- Navegación superior del sitio -->
+      <nav class="nav-links">
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Eventos</a>
+        <a href="#">Noticias</a>
+      </nav>
+
+      <!-- Acciones de usuario y menú desplegable -->
+      <div class="nav-right">
+        <div class="nav-actions">
+          <button class="btn btn-secondary">Iniciar sesión</button>
+          <button class="btn btn-primary">Registrarse</button>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Panel lateral del menú hamburguesa -->
+    <div class="menu-panel" id="menuPanel">
+      <a href="#">👤 Perfil</a>
+      <a href="#">🔐 Iniciar sesión</a>
+      <a href="#">📋 Mi cuenta</a>
+      <a href="#">⚙️ Configuración</a>
+      <a href="#">📞 Contacto</a>
+    </div>
+  </header>
+
+  <!-- Contenido principal del landing page -->
+  <main>
+    <!-- Hero con imagen cambiante y texto principal -->
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="eyebrow" id="heroBadge">Información institucional</span>
+          <h1 id="heroTitle">Bienvenidos a la Plataforma Ciudadana Inteligente</h1>
+          <p id="heroSubtitle">
+            Consulta eventos, noticias, servicios y contenidos institucionales de forma rápida,
+            organizada y accesible para todos.
+          </p>
+
+          <!-- Bloque de indicadores centrados -->
+          <div class="mini-stats">
+            <div>
+              <strong>120+</strong>
+              <span>Servicios</span>
+            </div>
+            <div>
+              <strong>36</strong>
+              <span>Eventos</span>
+            </div>
+            <div>
+              <strong>98%</strong>
+              <span>Satisfacción</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tarjeta lateral con próximos eventos -->
+        <aside class="hero-card">
+          <div class="hero-card-top">
+            <a href="#" class="hero-card-title">
+              <span>📅</span>
+              <h3>Próximos Eventos</h3>
+            </a>
+          </div>
+
+          <div class="event-list">
+            <div class="event-item active">
+              <div class="event-date">20<br />JUN</div>
+              <div>
+                <strong>Feria municipal</strong>
+                <div class="event-meta">Parque central · 18:00</div>
+              </div>
+            </div>
+            <div class="event-item">
+              <div class="event-date">24<br />JUN</div>
+              <div>
+                <strong>Taller de ciudadanía</strong>
+                <div class="event-meta">Casa de la cultura · 09:00</div>
+              </div>
+            </div>
+            <div class="event-item">
+              <div class="event-date">30<br />JUN</div>
+              <div>
+                <strong>Jornada de salud</strong>
+                <div class="event-meta">Centro de salud · 08:00</div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <!-- Sección de contenido destacado -->
+    <section class="section featured-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Destacados</h2>
+          <a href="#">Ver todos</a>
+        </div>
+        <div class="featured-grid">
+          <article class="featured-card featured-card-large">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=900&q=80" alt="Ciudad" />
+            <div class="featured-body">
+              <span>Campaña</span>
+              <h3>Programa de participación ciudadana</h3>
+              <p>Conoce cómo aportar ideas y acompañar decisiones locales.</p>
+            </div>
+          </article>
+          <article class="featured-card">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="Evento" />
+            <div class="featured-body">
+              <span>Evento</span>
+              <h3>Jornada cultural en el centro</h3>
+            </div>
+          </article>
+          <article class="featured-card">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80" alt="Servicios" />
+            <div class="featured-body">
+              <span>Servicio</span>
+              <h3>Nueva plataforma de trámites</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de módulos informativos -->
+    <section class="section modules-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Módulos informativos</h2>
+        </div>
+        <div class="modules-grid">
+          <div class="module-card module-tourism">
+            <span>🏞️</span>
+            <div>Turismo</div>
+          </div>
+          <div class="module-card module-events">
+            <span>🎉</span>
+            <div>Eventos</div>
+          </div>
+          <div class="module-card module-education">
+            <span>🎓</span>
+            <div>Educación</div>
+          </div>
+          <div class="module-card module-health">
+            <span>🏥</span>
+            <div>Salud</div>
+          </div>
+          <div class="module-card module-others">
+            <span>📂</span>
+            <div>Otros</div>
+          </div>
+          <div class="module-card module-more">
+            <span>➕</span>
+            <div>Más módulos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de contenido adicional con imágenes -->
+    <section class="section dynamic-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Secciones dinámicas</h2>
+        </div>
+        <div class="dynamic-grid">
+          <article class="dynamic-card">
+            <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=900&q=80" alt="Historia" />
+            <div>
+              <strong>Historia</strong>
+              <p>Información institucional y datos históricos.</p>
+            </div>
+          </article>
+          <article class="dynamic-card">
+            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80" alt="Cultura" />
+            <div>
+              <strong>Cultura</strong>
+              <p>Actividades, tradiciones y patrimonio local.</p>
+            </div>
+          </article>
+          <article class="dynamic-card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Noticias" />
+            <div>
+              <strong>Noticias</strong>
+              <p>Comunicados y novedades de la entidad.</p>
+            </div>
+          </article>
+          <article class="dynamic-card">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Programas" />
+            <div>
+              <strong>Programas</strong>
+              <p>Iniciativas, proyectos y servicios disponibles.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div>
+        <strong>Municipio de Bruselas</strong>
+        <p>Plataforma Ciudadana Inteligente</p>
+      </div>
+      <div>
+        <p>Contacto · Atención ciudadana · Transparencia</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="ejercicios.js" defer></script>
+</body>
+</html>
